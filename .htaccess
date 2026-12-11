@@ -1,0 +1,4 @@
+# Renvoie dictori.com vers https://www.dictori.com
+RewriteEngine On
+RewriteCond %{REQUEST_URI} !^/\.well-known/
+RewriteRule ^(.*)$ https://www.dictori.com/$1 [R=301,L]
